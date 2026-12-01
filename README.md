@@ -37,8 +37,8 @@ Open `analysis.ipynb` from this folder for a guided and executable record of exp
 3. Deploy and verify the app loads the committed model and returns an output for a sample input.
 4. Record your actual live `.streamlit.app` URL below (never invent it).
 
-**Public repository:** _Add URL after publishing_  
-**Live Streamlit app:** _Add URL after deploying and testing_
+**Public repository:**  [Link](https://github.com/mrbenzeal/Customer-Churn-Prediction)
+**Live Streamlit app:** [Link](https://customer-churn-prediction-by-mrbenzeal.streamlit.app/)
 
 ## Limitations and ethics
 The three inputs intentionally limit predictive power; TotalCharges is cleaned for source-data quality checks but excluded from training to match the app. A probability is not evidence of why a person leaves.
