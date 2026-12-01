@@ -38,6 +38,7 @@ Open `analysis.ipynb` from this folder for a guided and executable record of exp
 4. Record your actual live `.streamlit.app` URL below (never invent it).
 
 **Public repository:**  [Link](https://github.com/mrbenzeal/Customer-Churn-Prediction)
+
 **Live Streamlit app:** [Link](https://customer-churn-prediction-by-mrbenzeal.streamlit.app/)
 
 ## Limitations and ethics
