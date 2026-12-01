@@ -1,0 +1,43 @@
+{
+  "dataset_rows": 7043,
+  "features": [
+    "tenure",
+    "Contract",
+    "MonthlyCharges"
+  ],
+  "selected_model": "logistic_regression",
+  "evaluation": {
+    "logistic_regression": {
+      "accuracy": 0.7189496096522356,
+      "churn_precision": 0.4819672131147541,
+      "churn_recall": 0.786096256684492,
+      "confusion_matrix": [
+        [
+          719,
+          316
+        ],
+        [
+          80,
+          294
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.7430801987224982,
+      "churn_precision": 0.5122950819672131,
+      "churn_recall": 0.6684491978609626,
+      "confusion_matrix": [
+        [
+          797,
+          238
+        ],
+        [
+          124,
+          250
+        ]
+      ]
+    }
+  },
+  "split": "80/20 stratified holdout, random_state=42",
+  "limitations": "Three-input screening model, not individual-level causal evidence; class-weighted; TotalCharges excluded to avoid app/train feature mismatch."
+}
