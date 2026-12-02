@@ -4,7 +4,7 @@ import pandas as pd # Pandas is a popular Python library for data manipulation a
 import joblib # Joblib is a library for efficiently serializing and deserializing Python objects, often used for saving and loading machine learning models.
 from pathlib import Path # The pathlib module provides an object-oriented interface for working with file system paths. It allows you to manipulate and interact with file paths in a more intuitive way compared to traditional string-based methods.
 
-"""Loading Of The Trained Model & The Full Backend Of The streamlit_app"""
+#Loading Of The Trained Model & The Full Backend Of The streamlit_app
 st.set_page_config(page_title="Churn Predictor",page_icon="📉") # Set the page configuration for the Streamlit app
 st.title("📉 Customer churn prediction") # Set the title of the Streamlit app
 st.caption("Tech4Youth capstone • Obinna Ani (@mrbenzeal) • educational use only") # Set a caption for the Streamlit app
