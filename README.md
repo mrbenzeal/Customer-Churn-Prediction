@@ -95,7 +95,7 @@ On macOS/Linux use `source .venv/bin/activate`. Then:
 ```bash
 python -m pip install -r requirements.txt
 python train.py
-streamlit run streamlit_app.py
+py -m streamlit run streamlit_app.py
 ```
 
 Open `analysis.ipynb` in Jupyter to explore the workflow. If dataset retrieval fails, consult the dataset source and training script for the expected file location. Only load trusted Joblib artifacts.
