@@ -27,7 +27,8 @@ Telecom providers lose recurring revenue when subscribers leave. Identifying cus
 
 - Source: [IBM Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 - Records used: 7,043
-- Inputs and target: Tenure (months), contract category and monthly charges; target: churn (Yes/No).
+- Inputs: Tenure (months), contract category and monthly charges.
+- Target: churn (Yes/No).
 
 ## Technology stack
 
