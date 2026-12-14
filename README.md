@@ -113,6 +113,14 @@ The model uses only three features; probabilities are not causal explanations or
 
 Add more relevant features, cross-validation, probability calibration and cost-sensitive threshold selection.
 
+##  :movie_camera: Video Demo
+- After a brief introduction, let's dive a little deeper into the project.
+- Here is the walkthrough of the Telco Customer Churn project.
+
+https://github.com/user-attachments/assets/e5818fdf-a7f9-41b3-95ce-d0a8d866170f
+
+<p align="center">Video Demonstration</p>
+
 ## Author and license
 
 I am **Obinna Ani**, an aspiring AI/ML practitioner seeking internship opportunities to apply and strengthen my skills in data analysis, model development and practical AI solutions.
